@@ -1,1 +1,1 @@
-The [Dow Jones Today](www.spa-etf.com) is near record highs. Investors tracking the index should focus on the long run returns rather than trying to pick short term market tops or bottoms. Dow Jones is the oldest US investment index.
+The [ETF Research](www.spa-etf.com) is near record highs. Investors tracking the index should focus on the long run returns rather than trying to pick short term market tops or bottoms. Dow Jones is the oldest US investment index.
